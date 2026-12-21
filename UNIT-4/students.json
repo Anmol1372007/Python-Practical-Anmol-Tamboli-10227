@@ -1,0 +1,80 @@
+{
+    "summary": {
+        "CSE": {
+            "mean": 75.75,
+            "minimum": 45,
+            "maximum": 95,
+            "count": 4
+        },
+        "IT": {
+            "mean": 75,
+            "minimum": 65,
+            "maximum": 88,
+            "count": 3
+        },
+        "ECE": {
+            "mean": 71.33,
+            "minimum": 55,
+            "maximum": 90,
+            "count": 3
+        }
+    },
+    "qualified_students": [
+        {
+            "ID": 1,
+            "Name": "Aman",
+            "Branch": "CSE",
+            "Score": 85,
+            "Status": "Pass"
+        },
+        {
+            "ID": 2,
+            "Name": "Riya",
+            "Branch": "IT",
+            "Score": 72,
+            "Status": "Pass"
+        },
+        {
+            "ID": 4,
+            "Name": "Priya",
+            "Branch": "ECE",
+            "Score": 90,
+            "Status": "Pass"
+        },
+        {
+            "ID": 5,
+            "Name": "Neha",
+            "Branch": "IT",
+            "Score": 65,
+            "Status": "Pass"
+        },
+        {
+            "ID": 7,
+            "Name": "Simran",
+            "Branch": "CSE",
+            "Score": 78,
+            "Status": "Pass"
+        },
+        {
+            "ID": 8,
+            "Name": "Karan",
+            "Branch": "IT",
+            "Score": 88,
+            "Status": "Pass"
+        },
+        {
+            "ID": 9,
+            "Name": "Meena",
+            "Branch": "ECE",
+            "Score": 69,
+            "Status": "Pass"
+        },
+        {
+            "ID": 10,
+            "Name": "Arjun",
+            "Branch": "CSE",
+            "Score": 95,
+            "Status": "Pass"
+        }
+    ]
+}

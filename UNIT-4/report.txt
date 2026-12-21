@@ -1,0 +1,17 @@
+
+SERVER LOG ANALYSIS REPORT
+--------------------------
+Total Lines: 20
+Total Words: 120
+Total Characters: 939
+
+INFO Count: 10
+WARNING Count: 5
+ERROR Count: 5
+
+Top 5 Frequent Words:
+info: 10
+error: 6
+warning: 5
+server: 4
+user: 3
