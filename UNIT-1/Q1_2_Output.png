@@ -1,0 +1,32 @@
+Enter a paragraph: Madam is a student. Python is interesting!
+Enter a candidate password: Python@1234
+
+===== TEXT ANALYSIS REPORT =====
+Word Count: 7
+Sentence Count: 2
+
+Character Breakdown:
+Uppercase: 2
+Lowercase: 32
+Digits: 0
+Special Symbols: 2
+Spaces: 6
+
+Palindrome Words:
+madam
+
+Reversed Words:
+madaM si a tneduts. nohtyP si !gnitseretni
+
+Masked Preview:
+Madam is a student. Python is interesting!
+
+===== PASSWORD SECURITY REPORT =====
+Length at least 10 : Passed
+Mixed case : Passed
+Contains digit : Passed
+Contains symbol : Passed
+No spaces : Passed
+
+Password Strength: 5 / 5
+Very Strong Password
