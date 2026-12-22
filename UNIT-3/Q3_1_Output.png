@@ -1,0 +1,27 @@
+===== BANKING SYSTEM =====
+1. Create Account
+2. Deposit
+3. Withdraw
+4. Transfer
+5. Check Balance
+6. Show History
+7. Update Interest Rate
+8. Total Accounts
+9. Exit
+
+Enter choice: 1
+Enter 10 digit account number: 1234567890
+Enter name: Anmol
+Account Created!
+
+Enter choice: 2
+Enter account number: 1234567890
+Enter amount: 5000
+Deposit Successful!
+
+Enter choice: 5
+Enter account number: 1234567890
+Balance: 5000.0
+
+Enter choice: 8
+Total Accounts: 1
