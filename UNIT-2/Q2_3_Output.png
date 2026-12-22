@@ -1,0 +1,19 @@
+===== SCIENTIFIC CALCULATOR =====
+
+Enter choice: 1
+Enter first number: 10
+Enter second number: 20
+Result: 30.0
+Calculation Attempt Completed!
+
+Enter choice: 6
+Enter number: -9
+Negative square root!
+Calculation Attempt Completed!
+
+Enter choice: 9
+Calculation History: [30.0]
+Calculation Attempt Completed!
+
+Enter choice: 10
+Calculator Closed!
