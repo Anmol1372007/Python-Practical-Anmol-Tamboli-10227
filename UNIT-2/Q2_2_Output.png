@@ -1,0 +1,22 @@
+===== FUNCTIONAL TOOLKIT =====
+1. Fibonacci
+2. Factorial
+3. List Sum
+4. Lambda, Map and Filter
+5. Default and Keyword Arguments
+6. Exit
+
+Enter choice: 2
+Enter number: 5
+Factorial: 120
+Total Operations: 1
+
+Enter choice: 4
+Enter numbers: 1 2 3 4 5 6 -2
+Clean Numbers: [1, 2, 3, 4, 5, 6]
+Even Numbers: [2, 4, 6]
+Squared Numbers: [4, 16, 36]
+Total Operations: 2
+
+Enter choice: 6
+Program Ended!
